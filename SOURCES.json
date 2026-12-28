@@ -1,0 +1,32 @@
+[
+  {
+    "folder": "team-baseline",
+    "original": "https://github.com/PigeonLabs/KNU_Capstone1_CycleVAD",
+    "commit": "7aa58ce893181599c4b5bd6f779fa2461ce3f103",
+    "commit_date": "2026-10-12"
+  },
+  {
+    "folder": "ipad-normal",
+    "original": "https://github.com/b-jongwon/ipad-normal-video-ad",
+    "commit": "e2b6ffc84ab4d735c3bdec751482007e6297571d",
+    "commit_date": "2026-10-06"
+  },
+  {
+    "folder": "ipad-vlm",
+    "original": "https://github.com/b-jongwon/ipad-vlm-process-ad",
+    "commit": "cb6352401bc3a8d722ffbab2d3174d02c52e00a2",
+    "commit_date": "2026-10-06"
+  },
+  {
+    "folder": "adaptive-stall",
+    "original": "https://github.com/b-jongwon/cyclevad-adaptive-stall-ad",
+    "commit": "b4ed29e4c70a20210c685e01fe9d4addc6efed59",
+    "commit_date": "2026-10-12"
+  },
+  {
+    "folder": "controlled-ablation",
+    "original": "https://github.com/b-jongwon/cyclevad-controlled-ablation",
+    "commit": "ae3b94a03db90669ad2e70e72bcac1850686d66c",
+    "commit_date": "2026-10-16"
+  }
+]
