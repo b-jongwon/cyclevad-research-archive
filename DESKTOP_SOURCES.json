@@ -1,0 +1,53 @@
+{
+  "id": "ACT-010",
+  "checked": "2026-12-29",
+  "upstream": [
+    {
+      "original": "https://github.com/PigeonLabs/KNU_Capstone1_CycleVAD",
+      "folder": "team-baseline",
+      "commit": "7aa58ce893181599c4b5bd6f779fa2461ce3f103",
+      "commit_date": "2026-10-12"
+    },
+    {
+      "original": "https://github.com/b-jongwon/ipad-normal-video-ad",
+      "folder": "ipad-normal",
+      "commit": "e2b6ffc84ab4d735c3bdec751482007e6297571d",
+      "commit_date": "2026-10-06"
+    },
+    {
+      "original": "https://github.com/b-jongwon/ipad-vlm-process-ad",
+      "folder": "ipad-vlm",
+      "commit": "cb6352401bc3a8d722ffbab2d3174d02c52e00a2",
+      "commit_date": "2026-10-06"
+    },
+    {
+      "original": "https://github.com/b-jongwon/cyclevad-adaptive-stall-ad",
+      "folder": "adaptive-stall",
+      "commit": "b4ed29e4c70a20210c685e01fe9d4addc6efed59",
+      "commit_date": "2026-10-12"
+    },
+    {
+      "original": "https://github.com/b-jongwon/cyclevad-controlled-ablation",
+      "folder": "controlled-ablation",
+      "commit": "ae3b94a03db90669ad2e70e72bcac1850686d66c",
+      "commit_date": "2026-10-16"
+    },
+    {
+      "source": "desktop review",
+      "activity": "ACT-010",
+      "date": "2026-12-29",
+      "see": "DESKTOP_SOURCES.json"
+    }
+  ],
+  "files": {
+    "desktop/README-check.md": "6b662c342c4f83091a3932cee2f091006b81e684e5378e3112a5c6e8d1b85ca9",
+    "desktop/strict-v1.csv": "2b2316285251691939107d4942eb89b7943f5899988aec73a6a2e48ea931a7a3",
+    "desktop/threshold.csv": "3652d1d8861eb218601e1bc94d6f19e1dc6173e639f4911760a737543ed50166",
+    "desktop/verify_counts.py": "f5e7563b8872ffd48aa3a91553e1f6e18f9136d7882b6f590aa8a1332b5ac6a5",
+    "DESKTOP.md": "b73887ba56982265398b97000bcc704caa7e9c19072257d3dff36a1dd5bb40c2",
+    "PROJECT_HISTORY.md": "14f436652adbeb0db7c43339f4659cb93d567454190c525c5a9f9d6430826207",
+    "README.md": "3be82dd69ed461fde676626249249176fcf7a55f93be513a09902b5d21b2c8d7",
+    "SOURCES.json": "d6e953ec42bee8ec11d47f876adb25b44d83186082dd951214faad2609d94c8e"
+  },
+  "base_archive": "1e23f5489c74a05acd239ba87fe8e0ad3e2438ab"
+}

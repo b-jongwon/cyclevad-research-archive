@@ -35,3 +35,15 @@
 - ipad-vlm: included / snapshot — 156개
 - team-baseline: excluded / research image/visual material excluded; use original source reference — 28개
 - team-baseline: included / snapshot — 3669개
+
+
+## 2026-12-29 · 개발 기록 보완
+[검증 결과와 보관 범위](DESKTOP.md) · [출처](DESKTOP_SOURCES.json)
+
+
+## 검증에서 남긴 세 가지 질문
+
+왜 영상 66개 중 63개를 집계했는가? 실시간 AP와 처리량을 한 조건으로 말할 수 있는가? 오경보를 줄이면 탐지 사건도 줄었는가? [원본 실험 문서와 집계표](DESKTOP.md)에서 확인할 수 있다.
+
+
+[재검증 명령과 출력](desktop/README-check.md)

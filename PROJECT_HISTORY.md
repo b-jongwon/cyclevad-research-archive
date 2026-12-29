@@ -25,7 +25,7 @@
 
 정상-only 비교, 직접 VLM 실패/개선, 팀 원본과 본인 확장, 16장면 탐색·실사 4장면 통제 실험, 발표 스크립트까지 확보. AUROC/AP는 분류 정확도가 아니며 서로 다른 분할·조건끼리 퍼센트를 직접 합치지 않음.
 
-## 미확인 및 다음 검증
+## 노트북 정리 당시의 확인 과제
 
 최종 PPT·논문·데모·제출/수상 증빙, 팀원별 구현 확인. 독립 새 공정/카메라 평가, 실시간 통제 검증 및 오경보 임계치 재현. 데스크톱 D:의 종합설계 폴더와 원자료 확인 필요.
 
@@ -37,3 +37,27 @@
 - [b-jongwon/ipad-vlm-process-ad](https://github.com/b-jongwon/ipad-vlm-process-ad) → `ipad-vlm/`, 기준 커밋 `cb6352401bc3a8d722ffbab2d3174d02c52e00a2` (2026-10-06)
 - [b-jongwon/cyclevad-adaptive-stall-ad](https://github.com/b-jongwon/cyclevad-adaptive-stall-ad) → `adaptive-stall/`, 기준 커밋 `b4ed29e4c70a20210c685e01fe9d4addc6efed59` (2026-10-12)
 - [b-jongwon/cyclevad-controlled-ablation](https://github.com/b-jongwon/cyclevad-controlled-ablation) → `controlled-ablation/`, 기준 커밋 `ae3b94a03db90669ad2e70e72bcac1850686d66c` (2026-10-16)
+
+
+## 2026-12-29 · 추가 확인
+종합설계 비교 기록. 프레임 AP는 일반 외형 68.34%, 위치 조건부 72.46%, 진행 결합 73.44%였다. 실제 영상 63개에 대한 결과다. 적응형 경보 비교는 별도 조건으로 정상 프레임 오경보율 12.31%→4.57%, 이벤트 탐지 35→32건을 함께 기록했다. 팀 성과와 개인 실험을 구분한다.
+
+
+## 평가 대상 66개 중 63개를 지표에 사용한 이유
+
+2026-12-29에 실제 장면 R01~R04의 시험 JPEG 개수와 대응 NPY 라벨 첫 번째 차원을 대조했다. 모든 장면의 영상 66개, 33,462프레임을 집계했다. R02의 12번은 806/805, 13번은 609/608, 14번은 497/498로 영상과 라벨 길이가 달랐다. 오류가 생긴 프레임의 정확한 위치를 특정하기 어려워 strict-v1은 해당 세 영상을 지표에서 제외한다. 1,912프레임을 빼면 63개 영상, 31,550프레임이 남는다.
+
+[장면별 검사표](desktop/strict-v1.csv)는 영상 수와 길이의 대조 결과다. 데이터를 다시 학습하거나 모델의 점수를 새로 산출하지 않았다.
+
+## 수치를 재사용할 때의 기준
+
+| 실험 | 조건 | 결론 |
+|---|---|---|
+| E17 | C+P, seed 42, fold 0 | 두 프레임마다 갱신 시 AP 73.44%, 프레임마다 갱신 시 71.89% |
+| E16 | 매 프레임, JPEG 속도 시험 | 87.36 FPS, 새 점수 지연 p95 12.77ms |
+| E18C | 캐시 기반 B1→B3 | 정상 프레임 오경보율 12.31%→4.57%, 탐지 이벤트 35→32건 |
+| E18D | 온라인 stride 2, B3 | 탐지 이벤트 33건 |
+
+실시간 처리량과 정확도는 실행 조건을 함께 기록한다. 위치 조건부 외형을 비교하는 웹 데모와 연구의 진행 결합 모델은 보여주는 범위가 다르다. 팀 기준선과 개인 확장 실험의 경계는 SOURCES.json에서 확인할 수 있다.
+
+[E16 속도](https://github.com/PigeonLabs/KNU_Capstone1_CycleVAD/blob/7aa58ce893181599c4b5bd6f779fa2461ce3f103/docs/STREAMING_RESULTS.md) · [E17 정확도](https://github.com/PigeonLabs/KNU_Capstone1_CycleVAD/blob/7aa58ce893181599c4b5bd6f779fa2461ce3f103/docs/ONLINE_ACCURACY_RESULTS.md) · [E18 경보](https://github.com/PigeonLabs/KNU_Capstone1_CycleVAD/blob/7aa58ce893181599c4b5bd6f779fa2461ce3f103/docs/E18_RESULTS.md)

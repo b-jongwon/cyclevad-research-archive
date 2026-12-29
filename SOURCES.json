@@ -28,5 +28,11 @@
     "original": "https://github.com/b-jongwon/cyclevad-controlled-ablation",
     "commit": "ae3b94a03db90669ad2e70e72bcac1850686d66c",
     "commit_date": "2026-10-16"
+  },
+  {
+    "source": "desktop review",
+    "activity": "ACT-010",
+    "date": "2026-12-29",
+    "see": "DESKTOP_SOURCES.json"
   }
 ]
